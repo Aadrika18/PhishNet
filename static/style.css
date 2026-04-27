@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(135deg, #f0f4f8, #e6ecf3);
+    scroll-behavior: smooth;
+}
+.card {
+    border-radius: 12px;
+}
+.card-title, h2 {
+    font-weight: bold;
+}
+#loadingSpinner {
+    display: none;
+    margin: 10px auto;
+    text-align: center;
+}
+.alert {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+section {
+    scroll-margin-top: 80px;
+}
